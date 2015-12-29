@@ -2,6 +2,6 @@
 
 [[Tutorial|Tutorial]]
 
-Function Reference
+[[Function Reference|Functions]]
 
-UI Reference
+[[UI Reference|UI]]
