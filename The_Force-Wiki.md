@@ -1,6 +1,6 @@
 
 
-[Tutorial](https://github.com/shawnlawson/The_Force/wiki/Tutorial) 
+[[Tutorial|Tutorial]]
 
 Function Reference
 
