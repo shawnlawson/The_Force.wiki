@@ -1,5 +1,11 @@
 
 Hello World
+`glsl
+main() {
+gl_fragment = vec4(0,0,0,1);
+}
+
+`
 
 Color
 
