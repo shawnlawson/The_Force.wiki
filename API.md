@@ -3,8 +3,11 @@
 This is a list and description of the additional uniforms, variables, and functions made available from within The Force's text editor.
 
 ## Uniforms
+> testing
 
 **vec2      resolution**
+
+Returns the 
 
 **float     time**
 
