@@ -96,7 +96,7 @@ Returns the current pixel in normalized coordinates, 0.0 - 1.0. Top, left is (0,
 
 Returns the current pixel in typical four-quadrant Cartesian space. Pixels are aspect-ratio corrected to be square, if window is wider than it tall. 
 
-float box(vec2 p,vec2 b,float r,float f) 
+**float box(vec2 position, vec2 dimensions, float cornerRadius, float falloff)**
 
 Returns the value of a box (inside, outside, or on feathered edge) given the parameters for position, dimensions, corner radius, and falloff. Admit-ably not very useful in current implementation. Try something like the following, because boxes must be positioned relative to what type of coordinate space they are in.
 
@@ -105,7 +105,7 @@ box(uv() - vec2(0, 0), vec2(.1), .001, .001);
 ```
 
 
-**float circle(float x,float y,float r,float f)**
+**float circle(float positionX, float positionY, float radius, float falloff)**
 
 Returns the the value of a circle (inside, outside, or on feathered edge) given the parameters for position, radius, and edge falloff. Currently only calculates in uv(), square pixel space.
 
