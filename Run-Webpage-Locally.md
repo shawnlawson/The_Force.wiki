@@ -11,6 +11,8 @@ python -m SimpleHTTPServer 80    # or whatever other port you want.
 
 **To use HTTPS with `SimpleHTTPServer` is actually pretty simple!** Just follow [these instructions](https://gist.github.com/dergachev/7028596). Then when you access the URL just don't forget the `https` in the URL. You'll have to "accept" the invalid HTTPS certificate, but that's fine, it's just little old you.
 
+HTTPS python script also in [The_Force/pythonBridge](https://github.com/shawnlawson/The_Force/blob/gh-pages/pythonBridge/simple-https-server.py)
+
 ### Apache
 
 ##### this guide assumes you've not made a bunch of changes to the default apache2 config
