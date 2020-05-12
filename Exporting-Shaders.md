@@ -66,7 +66,14 @@ There are some differences in WebGL and GL syntax and compilation. If you're hos
 
 ## GL 4
 
-An "out" must be declared.
+No gl_FragColor
+
+```GLSL
+void main () {
+  gl_FragColor = vec4(1, 0, 0, 1);
+}
+
+Mut use "out"
 
 ```glsl
 out vec4 fragColor;
@@ -75,3 +82,5 @@ void main(){
   fragColor = vec4(1, 0, 0, 1);
 }
 ```
+
+
