@@ -59,3 +59,19 @@ A vector4 of the time passed since each range had a high amplitude. Can be Ignor
 ## uniform sampler2D backbuffer;
 
 This is a texture handle to the previously rendered frame. In The Force this is implemented with a ping-pong buffer technique. In a new host application this will be the hardest part to setup and will require the user to know their host application well enough to implement this. For example in TouchDesigner, I've used a Feedback TOP. 
+
+# WebGL to GL
+
+There are some differences in WebGL and GL syntax and compilation. If you're host application is not running this shader in a web page, Chromium instance, or other ... Electron, then some adjustments must me made. 
+
+## GL 4
+
+An "out" must be declared.
+
+```glsl
+out vec4 fragColor;
+
+void main(){
+  fragColor = vec4(1, 0, 0, 1);
+}
+```
