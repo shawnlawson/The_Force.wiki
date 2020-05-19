@@ -62,7 +62,7 @@ This is a texture handle to the previously rendered frame. In The Force this is 
 
 # WebGL to GL
 
-There are some differences in WebGL and GL syntax and compilation. If you're host application is not running this shader in a web page, Chromium instance, or other ... Electron, then some adjustments must me made. 
+There are some differences in WebGL and GL syntax and compilation. If your host application is not running this shader in a web page, Chromium instance, or other ... Electron, then some adjustments must me made. 
 
 ## GL 4
 
@@ -74,7 +74,7 @@ void main () {
 }
 ```
 
-Mut use "out"
+Must use "out"
 
 ```glsl
 out vec4 fragColor;
