@@ -64,11 +64,27 @@ gl_FragColor = vec4(radius, 0., 0., 1.);
 Uniforms
 
 
-Generators
+## Generators
 
 Sound
 * Mic, Line 
 * File
 * URL
 
-Texture Units
+## Texture Units
+
+#### Web Camera
+
+To access the web camera: 
+- Click on the gradient button (texture panel) on the bottom bar. 
+- Click the top left empty texture channel to select
+- Click the web camera button (row 0, column 3), circle with dot image.
+- Use code below to see
+
+```GLSL
+void main () {
+    vec2 uvN = uvN();
+    vec4 cam = texture2D( channel0, uvN);
+    gl_FragColor = vec4(cam.rgb, 1.0);
+}
+```
